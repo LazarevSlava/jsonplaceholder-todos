@@ -1,0 +1,97 @@
+.card {
+  width: 100%;
+  text-align: left;
+
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+
+  padding: 12px 14px;
+  margin-bottom: 8px;
+
+  background-color: var(--color-surface-alt);
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.1s ease;
+}
+
+.card:hover {
+  background-color: #f0f7ff;
+  border-color: var(--color-border-strong);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.06);
+  transform: translateY(-1px);
+}
+
+.card:focus-visible {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow:
+    0 0 0 2px rgba(24, 191, 255, 0.35),
+    0 10px 26px rgba(15, 23, 42, 0.12);
+}
+
+.cardSelected {
+  background-color: var(--color-primary-soft);
+  border-color: var(--color-primary);
+
+  box-shadow:
+    0 0 0 1px rgba(24, 191, 255, 0.25),
+    0 10px 26px rgba(15, 23, 42, 0.12);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+}
+
+.username {
+  font-size: 0.75rem;
+  color: var(--color-text-soft);
+}
+
+.name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+}
+
+.actions {
+  margin-top: 2px;
+}
+
+.showTodos {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 4px 10px;
+  border-radius: 999px;
+
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+
+  background: #e7f6ff;
+  color: var(--color-primary-strong);
+
+  transition:
+    background-color 0.15s ease,
+    transform 0.1s ease;
+}
+
+.showTodos:hover {
+  background: #d9f1ff;
+  transform: translateY(-1px);
+}
+
+.showTodos:active {
+  transform: translateY(0);
+}
